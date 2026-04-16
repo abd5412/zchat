@@ -1,0 +1,70 @@
+spring:
+  application:
+    name: IM-server
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:5432/im_db
+    username: ${DB_USERNAME:user1234}
+    password: ${DB_PASSWORD:pwd1234}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 20
+      connection-timeout: 30000
+      keepalive-time: 300000
+      idle-timeout: 600000
+      max-lifetime: 1200000
+      validation-timeout: 5000
+      connection-test-query: SELECT 1
+  redis:
+    host: ${REDIS_HOST:localhost}
+    password: ${REDIS_PASSWORD:}
+    port: 6379
+    database: 0
+    timeout: 10000
+    lettuce:
+      pool:
+        max-active: 20
+        max-idle: 10
+        min-idle: 2
+        max-wait: 3000
+        test-on-borrow: true
+        test-while-idle: true
+      shutdown-timeout: 100
+  mail:
+    host: smtp.qq.com
+    port: 465
+    username: ${MAIL_USERNAME:1234@qq.com}
+    password: ${MAIL_PASSWORD:pwd1234}
+    protocol: smtp
+    default-encoding: UTF-8
+    properties:
+      mail:
+        smtp:
+          auth: true
+          ssl:
+            enable: true
+  servlet:
+    multipart:
+      max-file-size: 200MB
+      max-request-size: 200MB
+
+server:
+  port: 8188
+
+logging:
+  level:
+    root: INFO
+    com.abd.imserver: DEBUG
+    com.abd.imserver.config.JdbcTemplateSqlLogAspect: INFO
+
+app:
+  website:
+    package-dir: ./uploads/releases
+  object-storage:
+    endpoint: ${OBJECT_STORAGE_ENDPOINT:http://localhost:9000}
+    access-key: ${OBJECT_STORAGE_ACCESS_KEY:admin}
+    secret-key: ${OBJECT_STORAGE_SECRET_KEY:admin1234}
+    bucket: ${OBJECT_STORAGE_BUCKET:imapp}
+    secure: ${OBJECT_STORAGE_SECURE:false}
+    auto-create-bucket: ${OBJECT_STORAGE_AUTO_CREATE_BUCKET:true}
+    root-prefix: ${OBJECT_STORAGE_ROOT_PREFIX:im}

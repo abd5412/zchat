@@ -1,0 +1,39 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="100" x2="900" y2="940" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EDB2F"/>
+      <stop offset="100%" stop-color="#00A81A"/>
+    </linearGradient>
+    <filter id="shadow" x="140" y="200" width="760" height="560" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect x="64" y="64" width="896" height="896" rx="160" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)">
+    <!-- bubble body -->
+    <path d="
+      M 265 280
+      C 215 280, 178 320, 178 375
+      L 178 575
+      C 178 645, 232 690, 305 690
+      L 430 690
+      L 330 804
+      C 322 813, 325 828, 337 833
+      C 346 836, 356 835, 364 829
+      L 531 710
+      L 730 710
+      C 808 710, 872 648, 872 570
+      L 872 375
+      C 872 320, 835 280, 785 280
+      Z" fill="white"/>
+  </g>
+
+  <!-- signal strokes -->
+  <g stroke="#27BA1E" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M430 620 L530 520"/>
+    <path d="M500 620 L610 470"/>
+    <path d="M580 620 L710 440"/>
+  </g>
+</svg>

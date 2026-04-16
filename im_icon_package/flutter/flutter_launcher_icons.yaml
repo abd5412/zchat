@@ -1,0 +1,26 @@
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/app_icons/im_icon_1024.png
+
+  # Android 8+ adaptive icon
+  adaptive_icon_background: "#39C520"
+  adaptive_icon_foreground: assets/app_icons/im_icon_1024.png
+
+  # Optional but useful for web / desktop projects
+  web:
+    generate: true
+    image_path: assets/app_icons/im_icon_1024.png
+    background_color: "#39C520"
+    theme_color: "#39C520"
+
+  windows:
+    generate: true
+    image_path: assets/app_icons/im_icon_1024.png
+
+  macos:
+    generate: true
+    image_path: assets/app_icons/im_icon_1024.png

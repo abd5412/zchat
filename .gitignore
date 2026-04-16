@@ -1,0 +1,89 @@
+# System
+.DS_Store
+Thumbs.db
+Servers
+
+# IDE
+.idea/
+.vscode/
+*.iws
+*.iml
+*.ipr
+*.lock
+rebel.xml
+.settings/
+.apt_generated
+.classpath
+.factorypath
+.project
+.springBeans
+bin/
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Java / Maven / Gradle
+.gradle/
+build/
+target/
+*.class
+*.war
+*.ear
+
+# Logs
+logs/
+*.log
+
+# Archives / temp
+*.cache
+*.diff
+*.patch
+*.tmp
+*.swp
+*.java~
+*.properties~
+*.xml~
+sessionStore
+
+# Local generated files
+.metadata
+upload/
+uploads/
+gen_code/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+**/ios/.symlinks/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Pods/
+**/ios/Podfile.lock
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/Podfile.lock
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+app.*.symbols
+app.*.map.json
+
+# Android / Flutter Android
+**/android/.gradle/
+**/android/build/
+**/android/local.properties
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
